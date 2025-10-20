@@ -1,7 +1,8 @@
 import React from "react";
 import { FaRegEye, FaStar, FaShareAlt, FaRegBookmark } from "react-icons/fa";
+import { Link } from "react-router";
 const NewsCard = ({ news }) => {
-  const { title, author, rating, total_view, thumbnail_url, details, tags } =
+  const {id, title, author, rating, total_view, thumbnail_url, details, tags } =
     news;
   const formattedDate = new Date(
     news.author.published_date
@@ -42,9 +43,9 @@ const NewsCard = ({ news }) => {
         <p className="text-gray-600 text-sm">
           {details.length > 150 ? details.slice(0, 150) + "..." : details}
         </p>
-        <a href="#" className="text-primary font-semibold mt-2 hover:underline">
+        <Link to={`/news-details/${id}`} className="text-primary font-semibold mt-2 hover:underline">
           Read More
-        </a>
+        </Link>
 
         {/* Tags */}
         <div className="flex flex-wrap gap-2 mt-2">

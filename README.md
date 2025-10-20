@@ -1,1 +1,1 @@
-[Deploy firebase]("https://dragon-news-b9181.web.app/category/0")
+[Deploy firebase](https://dragon-news-b9181.web.app/category/0)
